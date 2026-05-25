@@ -11,3 +11,71 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.App {
+  text-align: center;
+}
+.container {
+  background-color: #0f172a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.Add {
+  background-color: #020617;
+  color: white;
+  padding: 30px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 300px;
+}
+.Add input{
+  background-color: #0f172a;
+  color: white;
+  width: 280px;
+  height: 40px;
+  font-size: 16px;
+  padding: 5px;
+  border-radius: 8px;
+  border: none;
+}
+.button-holder{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.button-holder button{
+  background-color: #ea580c;
+  color: white;
+  width: 60px;
+  height: 40px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+}
+.button-holder button:hover{
+  background-color: #f97316;
+}
+
+
+.clear-btn {  background-color: #dc2626;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.clear-btn:hover {  background-color: #b91c1c;
+} 
+.result-holder {  background-color: #0f172a;
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+}
